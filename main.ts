@@ -31,7 +31,7 @@ const BAND_SIGMAS = 2;
 const RSI_ENTRY_MAX = 25; // at or below: oversold
 const RSI_EXIT_MIN = 70; // at or above: bounced out
 const STOP_LOSS = [4n, 5n] as const; // worth 4/5 of cost
-const TAKE_PROFIT = [28n, 25n] as const; // worth 23/20 of cost
+const TAKE_PROFIT = [28n, 25n] as const; // worth 28/25 of cost (+12%)
 const MAX_SLIPPAGE_BPS = 100;
 
 interface SymbolHistory {
